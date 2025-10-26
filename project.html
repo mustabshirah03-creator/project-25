@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Print Random Numbers</title>
+</head>
+<body>
+  <p>Click the button below to print some random numbers!</p>
+  <button onclick="printNumbers()">Print Numbers</button>
+  <script>
+    function printNumbers() {
+      let count = 0;        
+      let total = 5;        
+      while (count < total) {
+        let randomNumber = Math.floor(Math.random() * 100) + 1;
+        document.write("Random number " + (count + 1) + ": " + randomNumber + "<br>");
+        count++;
+      }
+    }
+  </script>
+</body>
+</html>
